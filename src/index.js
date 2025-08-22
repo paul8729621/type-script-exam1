@@ -1,0 +1,14 @@
+var myString = "Hello, TypeScript!";
+console.log("String:", myString);
+var myNumber = 42;
+console.log("Number:", myNumber);
+var myBoolean = true;
+console.log("Boolean:", myBoolean);
+var myNull = null;
+console.log("Null:", myNull);
+var myAny = "This can be anything";
+console.log("Any string:", myAny);
+myAny = 10;
+console.log("changed to number:", myAny);
+myAny = false;
+console.log("changed to boolean:", myAny);
